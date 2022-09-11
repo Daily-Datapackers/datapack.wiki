@@ -44,7 +44,9 @@ item replace entity @s armor.head with jigsaw{CustomModelData:1000}
 # before you use any number make sure that it isn't used in this file: https://github.com/Daily-Datapackers/resources/blob/main/resourcepack/assets/minecraft/models/item/jigsaw.json
 tag @s add c.custom_model
 ```
- 
+
+***
+
 ## For cosmetics that don’t require an entity:
 
 In "particle_cosmetics.mcfunction" add
