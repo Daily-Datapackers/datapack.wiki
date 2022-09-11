@@ -18,3 +18,5 @@
   - [Shouldn't be touched](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards#scoreboards-that-shouldnt-be-touched-unless-you-know-what-you-are-doing)
 - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Create-Minigames)
 - [Cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Create-Cosmetics)
+  - [Entity required](https://github.com/Daily-Datapackers/datapack/wiki/Create-Cosmetics#for-cosmetics-that-require-an-entity)
+  - [Entity not required](https://github.com/Daily-Datapackers/datapack/wiki/Create-Cosmetics#for-cosmetics-that-dont-require-an-entity)
