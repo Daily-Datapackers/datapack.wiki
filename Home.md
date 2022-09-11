@@ -13,7 +13,7 @@ Here you can get information about all the current features and how to create ne
 
 ### Dev info and manual on how to reate new stuff
 
-- [CodeLib](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki/CodeLib)
+- [CodeLib](https://github.com/Daily-Datapackers/datapack/wiki/Code-Library)
 - [Scoreboards](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki/Scoreboards)
 - Minigames
 - Cosmetics
