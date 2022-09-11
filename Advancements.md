@@ -9,6 +9,8 @@
 
 `rejoin.json` reactivates commands that were running when the player left the server.
 
-## Cosmetics
-
 ## Minigames
+
+`activate_whack_a_frog.json` is used to activate a Whack a Frog machine when someone presses the red starting button.
+
+## Cosmetics
