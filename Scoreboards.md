@@ -18,6 +18,8 @@ If you create a new one please write an explanation for it in this list.
 
 `c.cosmetics` can be used for everything that has to do with cosmetics and can use `fake players`, currently only used by `%rotation`.
 
+***
+
 ## Scoreboards that shouldn't be touched unless you know what you are doing
 
 `player.id` is the id of the player, players get a unique id assigned as soon as they join the world! This scoreboard is **read-only**.
