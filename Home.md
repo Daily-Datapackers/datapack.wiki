@@ -4,17 +4,20 @@ Here you can get information about all the current features and how to create ne
 
 ***
 
-### Current features
-
+## Current Features
 - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames)
 - [Cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics)
+  - [Custom models](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#with-custom-model)
+  - [Particles only](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#particles-only)
 
 ***
 
-### Dev info and manual on how to create new stuff
+## Dev info and creation manual
 
-- [CodeLib](https://github.com/Daily-Datapackers/datapack/wiki/Code-Library)
+- [Code Library](https://github.com/Daily-Datapackers/datapack/wiki/Code-Library)
 - [Scoreboards](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards)
+  - [Free to use](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards#free-to-use-scoreboards-as-long-as-it-makes-sense)
+  - [Shouldn't be touched](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards#scoreboards-that-shouldnt-be-touched-unless-you-know-what-you-are-doing)
 - Minigames
 - Cosmetics
 
