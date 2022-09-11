@@ -2,7 +2,7 @@
 
 If you create a new one please write an explanation for it in this list.
 
-## Free to use Scoreboards (as long as it makes sense)
+# Free to use Scoreboards (as long as it makes sense)
 
 `temp` is a temporary storage for scores. Temporary means that the scores will be used in the same function or tick at least. If you need to store the score longer than that you should use another unique scoreboard.
 
@@ -20,7 +20,7 @@ If you create a new one please write an explanation for it in this list.
 
 ***
 
-## Scoreboards that shouldn't be touched unless you know what you are doing
+# Scoreboards that shouldn't be touched unless you know what you are doing
 
 `player.id` is the id of the player, players get a unique id assigned as soon as they join the world! This scoreboard is **read-only**.
 
