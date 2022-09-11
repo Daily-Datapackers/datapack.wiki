@@ -2,6 +2,7 @@
 
 ## Current Features
 > [**Minigames**](https://github.com/Daily-Datapackers/datapack/wiki/Minigames)
+
 > [**Cosmetics**](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics)
 
 ***
