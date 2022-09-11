@@ -4,4 +4,8 @@
 
 ## Hub Minigames
 
+coming soon...
+
 ## Minigames
+
+coming soon...
