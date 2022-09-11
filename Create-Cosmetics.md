@@ -45,6 +45,7 @@ item replace entity @s armor.head with jigsaw{CustomModelData:1000}
 tag @s add c.custom_model
 ```
 
+
 ***
 
 ## For cosmetics that don’t require an entity:
