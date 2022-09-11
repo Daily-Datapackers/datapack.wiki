@@ -6,7 +6,7 @@ Here you can get information about all the current features and how to create ne
 
 ### Current features
 
-- [Minigames](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki/Minigames)
+- [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames)
 - [Cosmetics](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki/Cosmetics)
 
 ***
