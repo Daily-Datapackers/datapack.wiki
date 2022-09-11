@@ -25,4 +25,4 @@
 ## 
 ### [Cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Create-Cosmetics)
   - [Entity required](https://github.com/Daily-Datapackers/datapack/wiki/Create-Cosmetics#for-cosmetics-that-require-an-entity)
-  - [Entity not required](https://github.com/Daily-Datapackers/datapack/wiki/Create-Cosmetics#for-cosmetics-that-dont-require-an-entity)# [Home](https://github.com/Daily-Datapackers/datapack/wiki)
+  - [Entity not required](https://github.com/Daily-Datapackers/datapack/wiki/Create-Cosmetics#for-cosmetics-that-dont-require-an-entity)
