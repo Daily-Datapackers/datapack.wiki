@@ -36,7 +36,7 @@
 - Firework (made by DiamondDP)
 <img src="https://i.imgur.com/fX0QbEt.png" width="300">
 
-- Flame Ring Animated (made by Flynecraft)
+- Flame Ring (made by Flynecraft)
 <img src="" width="300">
 
 - Flaming Tornado (made by DiamondDP)
