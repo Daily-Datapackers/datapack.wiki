@@ -1,4 +1,4 @@
-# [Home](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki)
+# [Home](https://github.com/Daily-Datapackers/datapack/wiki)
 
 ## Current Features
 - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames)
@@ -16,5 +16,5 @@
 - [Scoreboards](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards)
   - [Free to use](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards#free-to-use-scoreboards-as-long-as-it-makes-sense)
   - [Shouldn't be touched](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards#scoreboards-that-shouldnt-be-touched-unless-you-know-what-you-are-doing)
-- Minigames
-- Cosmetics
+- [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Create-Minigames)
+- [Cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Create-Cosmetics)
