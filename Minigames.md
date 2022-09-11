@@ -6,7 +6,9 @@ Only execute functions with an underscore at the beginning.
 
 ##
 
-`Whack a Frog`: You can build, and remove the nearest machine with the commands:
+`Whack a Frog` is a minigame similar to the whack a mole machines.
+
+You can build, and remove the nearest machine with the commands:
 
 ```mcfunction
 function minigames:whack_a_frog/_build_mashine
