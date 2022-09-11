@@ -6,6 +6,7 @@
   - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames#minigames)
 ## 
 ### [Cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics)
+  - [Using cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#using-cosmetics)
   - [Custom models](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#with-custom-model)
   - [Particles only](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#particles-only)
 
