@@ -1,3 +1,7 @@
+# This page teaches you how you can create new cosmetics with and without custom models and paricles
+
+***
+
 ## For Cosmetics that require an entity:
  
 In "tick.mcfunction" add
