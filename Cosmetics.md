@@ -1,8 +1,23 @@
-# This Pages shows all cosmetics
+# This page shows all cosmetics
+
+## Using cosmetics
+
+To equip/change and unequip cosmetics use these commands:
+
+```mcfunction
+function cosmetics:<cosmetic name>/equip
+```
+```mcfunction
+function cosmetics:<cosmetic name>/unequip
+```
+
+***
 
 ## With Custom Model
 
 - Blaze Rods (made by Flynecraft)
+
+***
 
 ## Particles Only
 
