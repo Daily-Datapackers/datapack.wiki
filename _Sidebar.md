@@ -3,7 +3,8 @@
 ## Current Features
 - [**Minigames**](https://github.com/Daily-Datapackers/datapack/wiki/Minigames)
 - [**Cosmetics**](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics)
-  - [**Custom Models**](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#with-custom-model)
+  - [**Custom models**](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#with-custom-model)
+  - [**Particles only**](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#particles-only)
 
 ***
 
