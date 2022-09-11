@@ -28,7 +28,6 @@ Here you can get information about all the current features and how to create ne
   - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Advancements#minigames)
 ##
 ### [Loot Tables](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables)
-  - [Main](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables#main)
 ## 
 ### [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames)
   - [Hub Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames#hub-minigames)
