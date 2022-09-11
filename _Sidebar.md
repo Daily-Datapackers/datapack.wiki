@@ -6,7 +6,7 @@
 
 ***
 
-## Dev info and manual on how to create new stuff
+## Dev info and creation manual
 
 - [**CodeLib**](https://github.com/Daily-Datapackers/datapack/wiki/Code-Library)
 - [**Scoreboards**](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards)
