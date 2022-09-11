@@ -22,9 +22,9 @@
 ### [Advancements](https://github.com/Daily-Datapackers/datapack/wiki/Advancements)
   - [Main](https://github.com/Daily-Datapackers/datapack/wiki/Advancements#main)
   - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Advancements#minigames)
-  - [Cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Advancements#cosmetics)
 ##
 ### [Loot Tables](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables)
+  - [Main](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables#main)
 ## 
 ### [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames)
   - [Hub Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames#hub-minigames)
