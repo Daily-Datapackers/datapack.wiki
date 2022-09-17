@@ -23,4 +23,4 @@ function minigames:whack_a_frog/_remove_nearest_mashine
 
 ## Minigames
 
-- Run or Die
+- `Run or Die`
