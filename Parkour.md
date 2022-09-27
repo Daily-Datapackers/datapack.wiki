@@ -1,3 +1,6 @@
+`Trigger Block` not done yet
+
+##
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">`Toggle Block` This block switches between two states, solid and ghost.
 
@@ -27,3 +30,19 @@
 - Toggle State: If set to 1 it will start following the path. If set to 0 mid-path it will stop and continue from where it stopped when set to 1 again.
 
 <br>**Command:** `/loot give @s loot minigames:parkour_blocks/snake_block`
+
+##
+
+`Ceiling Block` not done yet
+
+##
+
+`Fan Block` not done yet
+
+##
+
+`Death Block` not done yet
+
+##
+
+`Portal Block` not done yet
