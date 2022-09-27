@@ -13,7 +13,7 @@
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/block_selector.png?raw=true" width="40">`Block Selector`
 
-`Info Getter`
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/block_selector.png" width="40">`Info Getter`
 
 `Val Selector`
 
