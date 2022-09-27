@@ -38,7 +38,7 @@ If you create a new one please write an explanation for it in this list.
 
 ##
 
-´parkour.id´ is the id of parkours that used at least 1 special parkour block. It is used to target and activate/deactivate all the blocks in a parkour.
+`parkour.id` is the id of parkours that used at least 1 special parkour block. It is used to target and activate/deactivate all the blocks in a parkour.
 
 ##
 
