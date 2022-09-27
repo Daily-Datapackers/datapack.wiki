@@ -1,6 +1,8 @@
 # [Home](https://github.com/Daily-Datapackers/datapack/wiki)
 
 ## Current Features
+### [Builder Tools](https://github.com/Daily-Datapackers/datapack/wiki/Builder-Tools)
+##
 ### [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames)
   - [Hub Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames#hub-minigames)
   - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames#minigames)
