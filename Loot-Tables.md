@@ -62,11 +62,12 @@
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">`Toggle Block` This block switches between two states, solid and ghost.
 
 <br>**Settings:**
-- Timer: Time till changing states. If 0 timer won't count and the blcok has to activated with a trigger block.
+- Parkour ID: The number of the parkour this block is used in.
+- Block Material: The material of the placed block.
+- Timer: Time till changing states. If 0 timer won't count and the block has to activate with a trigger block.
 - Timer Start: How much time already passed on the timer. (if it's bigger than the timer it will snap back to 1)
 - Toggle State: If 0 state is solid. If 1 state is ghost.
  
-
 <br>**Command:** `/loot give @s loot minigames:parkour_blocks/toggle_block`
 
 ##
