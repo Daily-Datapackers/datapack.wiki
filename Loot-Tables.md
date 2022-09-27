@@ -61,7 +61,7 @@
 
 ## Minigames
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">`Toggle Block`
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">`Toggle Block` This block can change between to states, solid and ghost.
 
 <br>**Command:** `/loot give @s loot minigames:parkour_blocks/toggle_block`
 
