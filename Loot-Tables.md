@@ -59,7 +59,7 @@
 
 ## Minigames
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">`Toggle Block`
 
 <br>**Command:** `/loot give @s loot minigames:parkour_blocks/toggle_block`
 
