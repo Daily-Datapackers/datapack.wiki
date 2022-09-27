@@ -25,4 +25,13 @@ function minigames:whack_a_frog/_remove_nearest_mashine
 
 - `Parkour`
 
-- `Run or Die`
+- `Dont Stop Running`
+
+**Dont Stop Running** is a game, where your goal is to not stop running!
+
+To give yourself the tag, that doesn't let you stop running, do this command:
+```mcfunction
+tag @s add dont_stop_running.running
+```
+
+_**[I'll put a checkpoint command when it's done!]**_
