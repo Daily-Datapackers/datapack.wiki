@@ -60,7 +60,7 @@
 ##
 
 ## Minigames
-a
+
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">`Toggle Block` This block can change between to states, solid and ghost.
 <br>**Settings:**
 - 
