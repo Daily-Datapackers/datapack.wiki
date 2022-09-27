@@ -58,8 +58,7 @@
 <br>**Command:** `/loot give @s loot tools:blocktype_changer`
 
 ## Minigames
-
-`Toggle Block` This block can change between to states, solid and ghost.
+Toggle Block` This block can change between to states, solid and ghost.
 <br>**Settings:**
 - 
 - 
