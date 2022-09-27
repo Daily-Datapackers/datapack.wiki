@@ -26,6 +26,8 @@ function minigames:whack_a_frog/_remove_nearest_mashine
 - `Parkour` regards all the special blocks that are used in jump and run maps
     - [Detailed info on all the special blocks](https://github.com/Daily-Datapackers/datapack/wiki/Parkour)
 
+##
+
 - `Dont Stop Running`
 
 **Dont Stop Running** is a game, where your goal is to not stop running!
