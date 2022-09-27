@@ -8,7 +8,7 @@ If you create a new one please write an explanation for it in this list.
 
 ##
 
-`timer<number>` is a timer. If you need a timer more just add one in "main:load.mcfunction". Please keep the timer name format the same: the word timer with the next higher number directly attached.
+`ninigames.timer<number>` is a timer for all minigames stuff. If you need a timer more just add one in "minigames:load.mcfunction". Please keep the timer name format the same: the word timer with the next higher number directly attached.
 
 ##
 
