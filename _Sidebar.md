@@ -14,24 +14,19 @@
 
 ## Dev info and creation manual
 
-### [Code Library](https://github.com/Daily-Datapackers/datapack/wiki/Code-Library)
-## 
-### [Scoreboards](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards)
-  - [Free to use](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards#free-to-use-scoreboards-as-long-as-it-makes-sense)
-  - [Shouldn't be touched](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards#scoreboards-that-shouldnt-be-touched-unless-you-know-what-you-are-doing)
-##
-### [Advancements](https://github.com/Daily-Datapackers/datapack/wiki/Advancements)
-  - [Main](https://github.com/Daily-Datapackers/datapack/wiki/Advancements#main)
-  - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Advancements#minigames)
-##
-### [Loot Tables](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables)
-  - [Internal Usage Only](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables#internal-usage-only)
-  - [Special Items](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables#special-items)
-## 
-### [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames)
-  - [Hub Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames#hub-minigames)
-  - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames#minigames)
-## 
-### [Cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Cosmetics)
-  - [Entity required](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Cosmetics#for-cosmetics-that-require-an-entity)
-  - [Entity not required](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Cosmetics#for-cosmetics-that-dont-require-an-entity)
+- [Code Library](https://github.com/Daily-Datapackers/datapack/wiki/Code-Library) 
+- [Scoreboards](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards)
+    - [Free to use](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards#free-to-use-scoreboards-as-long-as-it-makes-sense)
+    - [Shouldn't be touched](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards#scoreboards-that-shouldnt-be-touched-unless-you-know-what-you-are-doing)
+- [Advancements](https://github.com/Daily-Datapackers/datapack/wiki/Advancements)
+    - [Main](https://github.com/Daily-Datapackers/datapack/wiki/Advancements#main)
+    - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Advancements#minigames)
+- [Loot Tables](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables)
+    - [Internal Usage Only](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables#internal-usage-only)
+    - [Special Items](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables#special-items)
+- [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames)
+    - [Hub Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames#hub-minigames)
+    - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames#minigames)
+- [Cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Cosmetics)
+    - [Entity required](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Cosmetics#for-cosmetics-that-require-an-entity)
+    - [Entity not required](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Cosmetics#for-cosmetics-that-dont-require-an-entity)
