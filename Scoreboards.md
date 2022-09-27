@@ -34,5 +34,21 @@ If you create a new one please write an explanation for it in this list.
 
 ##
 
-`whack_a_frog.id` is used in the "Whack a Frog" minigame to select the frogs to play their animation. 
+`whack_a_frog.id` is used in the "Whack a Frog" minigame to select the frogs to play their animation.
+
+## Parkour
+
+´parkour.id´ 
+
+##
+
+`parkour.block_id`
+
+##
+
+`parkour.active`
+
+##
+
+`parkour.toggle`
 
