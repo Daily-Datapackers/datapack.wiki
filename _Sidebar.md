@@ -25,6 +25,8 @@
   - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Advancements#minigames)
 ##
 ### [Loot Tables](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables)
+  - [Internal Usage Only](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables#internal-usage-only)
+  - [Special Items](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables#special-items)
 ## 
 ### [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames)
   - [Hub Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames#hub-minigames)
