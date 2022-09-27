@@ -41,7 +41,8 @@
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_setter.png" width="40">`Val Setter` With this tool you can change the different settings of a block.
 - Shift-right-clicking changes the settings of the tool.
 - right-clicking changes the selected settings:
-> adada > asdsadsa
+> adada
+<br>asdsadsa
 
 <br>**Command:** `/loot give @s loot tools:val_setter`
 
