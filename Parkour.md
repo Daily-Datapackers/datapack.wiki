@@ -5,7 +5,7 @@
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">`Toggle Block` This block switches between two states, solid and ghost.
 
 <br>**Settings:**
-- Parkour ID: The number of the parkour this block is used in.
+- Parkour ID: The number of the parkour this block is part of.
 - Main Block Material: The material of the placed block.
 - Secondary Block Material: Not used.
 - Activation state: If 0 not active. If 1 active.
@@ -20,7 +20,7 @@
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/snake_block.png" width="40">`Snake Block` This block, when triggered, will follow a path of light[level=0] blocks and will return to its start position when it can't find any. You can make loops but the end position cannot be the start position and the length cannot be longer than the path (for now).
 
 <br>**Settings:**
-- Parkour ID: The number of the parkour this block is used in.
+- Parkour ID: The number of the parkour this block is part of.
 - Main Block Material: The material of the placed blocks.
 - Secondary Block Material: The material of the placed blocks. (If you add a secondary material it will switch every block between main and secondary material)
 - Activation state: If 0 not active. If 1 active.
