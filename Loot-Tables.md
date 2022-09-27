@@ -13,9 +13,9 @@
 
 ## Tools
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/block_selector.png" width="40">`Block Selector` With this tool you can selectblocks, that you want to edit. 
-Right-click to select all parkour blocks in a 3 block range.
-Shift-right-click to select the nearest parkour block in a 3 block range.(all other selected blocks will be deselected)
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/block_selector.png" width="40">`Block Selector` With this tool you can selectblocks, that you want to edit.\n
+Right-click to select all parkour blocks in a 3 block range.\n
+Shift-right-click to select the nearest parkour block in a 3 block range.(all other selected blocks will be deselected)\n
 If there are no parkour blocks in a 3 block radius all selected blocks get deselected.
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/info_getter.png" width="40">`Info Getter`
