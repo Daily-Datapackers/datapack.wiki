@@ -15,12 +15,12 @@
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/block_selector.png" width="40">`Block Selector` With this tool you can select the blocks, that you want to edit.
 - **Multi Selection:** Right-click to select all parkour blocks in a 3 block range.
-- **Single Selection:** Shift-right-click to select the nearest parkour block in a 3 block range.(all other selected blocks will be deselected)
+- **Single Selection:** Shift-right-click to select the nearest parkour block in a 3 block range. (all other selected blocks will be deselected)
 - **Deselect:** If there are no parkour blocks in a 3 block radius all selected blocks get deselected.
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/info_getter.png" width="40">`Info Getter` If you single select 
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/info_getter.png" width="40">`Info Getter` Only if you single select a block you can read all it's settings
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_selector.png" width="40">`Val Selector`
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_selector.png" width="40">`Val Selector` With the val selector you can set the %val score of the settings scoreboard
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_setter.png" width="40">`Val Setter`
 
