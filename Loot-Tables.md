@@ -18,7 +18,7 @@
 - **Single Selection:** Shift-right-click to select the nearest parkour block in a 3 block range. (all other selected blocks will be deselected)
 - **Deselect:** If there are no parkour blocks in a 3 block radius all selected blocks get deselected.
 
-<br><br>**Command:** `/loot give @s loot tools:block_selector`
+<br>**Command:** `/loot give @s loot tools:block_selector`
 
 ##
 
