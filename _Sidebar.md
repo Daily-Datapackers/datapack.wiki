@@ -1,16 +1,14 @@
 # [Home](https://github.com/Daily-Datapackers/datapack/wiki)
 
 ## Current Features
-### [Builder Tools](https://github.com/Daily-Datapackers/datapack/wiki/Builder-Tools)
-##
-### [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames)
-  - [Hub Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames#hub-minigames)
-  - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames#minigames)
-## 
-### [Cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics)
-  - [Using cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#using-cosmetics)
-  - [Custom models](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#with-custom-model)
-  - [Particles only](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#particles-only)
+- [Builder Tools](https://github.com/Daily-Datapackers/datapack/wiki/Builder-Tools)
+- [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames)
+    - [Hub Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames#hub-minigames)
+    - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames#minigames)
+- [Cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics)
+    - [Using cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#using-cosmetics)
+    - [Custom models](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#with-custom-model)
+    - [Particles only](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#particles-only)
 
 ***
 
