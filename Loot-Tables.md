@@ -51,7 +51,7 @@
 
 ##
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/blocktype_changer.png" width="40">`Blocktype Changer` This tool is used to change a parkour blocks main and secondary material (Every block can store a secondary material but not every block uses it). To use this tool you have to thow the new material on the block and place the blocktype changer on top.
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/blocktype_changer.png" width="40">`Blocktype Changer` This tool is used to change a parkour blocks main and secondary material (Every block can store a secondary material but not every block uses it). When changing you have to throw the new material on the block and place the blocktype changer on top.
 - Using mainhand will change the main material.
 - Using offhand will change the secondary material.
 
