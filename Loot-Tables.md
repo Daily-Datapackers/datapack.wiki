@@ -30,6 +30,8 @@
 - By shift-right-clicking, you can set it back to 0.
 - If you don't want to use this tool just set the score manually with the command `/scoreboard players set %val settings <number>`
 
+<brbr>
+
 ##
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_setter.png" width="40">`Val Setter`
