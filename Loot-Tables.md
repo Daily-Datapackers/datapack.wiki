@@ -38,7 +38,7 @@
 
 ##
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_setter.png" width="40">`Val Setter`
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_setter.png" width="40">`Val Setter` This tool sets 
 
 <br>**Command:** `/loot give @s loot tools:val_setter`
 
