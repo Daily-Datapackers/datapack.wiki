@@ -19,6 +19,7 @@
 - **Deselect:** If there are no parkour blocks in a 3 block radius all selected blocks get deselected.
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/info_getter.png" width="40">`Info Getter` Only if you single select a block you can read all it's settings<br>
+<p></p>
 <img src="https://i.imgur.com/aEituDW.png" width="300">
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_selector.png" width="40">`Val Selector` With the val selector you can set the %val score of the settings scoreboard
