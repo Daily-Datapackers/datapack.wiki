@@ -25,6 +25,8 @@
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/info_getter.png" width="40">`Info Getter` Only if you single select a block you can read all it's settings<br>
 <p><img src="https://i.imgur.com/aEituDW.png" width="400">
 
+<br>**Command:** `/loot give @s loot tools:info_getter`
+
 ##
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_selector.png" width="40">`Val Selector` With the val selector you can set the %val score of the settings scoreboard.
@@ -32,13 +34,19 @@
 - By shift-right-clicking, you can set it back to 0.
 - If you don't want to use this tool just set the score manually with the command `/scoreboard players set %val settings <number>`
 
+<br>**Command:** `/loot give @s loot tools:val_selector`
+
 ##
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_setter.png" width="40">`Val Setter`
 
+<br>**Command:** `/loot give @s loot tools:val_setter`
+
 ##
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/blocktype_changer.png" width="40">`Blocktype Changer`
+
+<br>**Command:** `/loot give @s loot tools:blocktype_changer`
 
 ##
 
