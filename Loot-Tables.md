@@ -11,7 +11,7 @@
 
 ## Tools
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/block_selector.png?raw=true" width="30">`Block Selector`
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/block_selector.png?raw=true" width="40">`Block Selector`
 
 `Info Getter`
 
