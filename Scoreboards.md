@@ -22,21 +22,23 @@ If you create a new one please write an explanation for it in this list.
 
 ## Scoreboards that shouldn't be touched unless you know what you are doing
 
+### Misc
+
 `player.id` is the id of the player, players get a unique id assigned as soon as they join the world! This scoreboard is **read-only**.
 
 ##
 
 `hub.rejoin` is used to reactivate a player's cosmetics when rejoining.
 
-##
+### Cosmetics
 
 `c.equipped_cosmetic` stores the id of the cosmetic the player is currently using.
 
-##
+### Whack a Frog
 
 `whack_a_frog.id` is used in the "Whack a Frog" minigame to select the frogs to play their animation.
 
-## Parkour
+### Parkour
 
 ´parkour.id´ 
 
