@@ -18,6 +18,8 @@
 - **Single Selection:** Shift-right-click to select the nearest parkour block in a 3 block range. (all other selected blocks will be deselected)
 - **Deselect:** If there are no parkour blocks in a 3 block radius all selected blocks get deselected.
 
+<br><br>**Command:** `/loot give @s loot tools:block_selector`
+
 ##
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/info_getter.png" width="40">`Info Getter` Only if you single select a block you can read all it's settings<br>
@@ -29,8 +31,6 @@
 - With a right click, it adds your current Rotation[1] to the score.
 - By shift-right-clicking, you can set it back to 0.
 - If you don't want to use this tool just set the score manually with the command `/scoreboard players set %val settings <number>`
-
-<brbr>
 
 ##
 
