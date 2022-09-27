@@ -14,7 +14,7 @@
 
 ## Dev info and creation manual
 
-- [Code Library](https://github.com/Daily-Datapackers/datapack/wiki/Code-Library) 
+- [Code Library](https://github.com/Daily-Datapackers/datapack/wiki/Code-Library)<br>
 - [Scoreboards](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards)
     - [Free to use](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards#free-to-use-scoreboards-as-long-as-it-makes-sense)
     - [Shouldn't be touched](https://github.com/Daily-Datapackers/datapack/wiki/Scoreboards#scoreboards-that-shouldnt-be-touched-unless-you-know-what-you-are-doing)
