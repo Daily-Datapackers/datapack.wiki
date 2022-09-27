@@ -22,8 +22,6 @@ If you create a new one please write an explanation for it in this list.
 
 ## Scoreboards that shouldn't be touched unless you know what you are doing
 
-### Misc
-
 `player.id` is the id of the player, players get a unique id assigned as soon as they join the world! This scoreboard is **read-only**.
 
 ##
@@ -32,30 +30,24 @@ If you create a new one please write an explanation for it in this list.
 
 ##
 
-### Cosmetics
-
 `c.equipped_cosmetic` stores the id of the cosmetic the player is currently using.
 
 ##
 
-### Whack a Frog
-
 `whack_a_frog.id` is used in the "Whack a Frog" minigame to select the frogs to play their animation.
-##
-
-### Parkour
-
-´parkour.id´ 
 
 ##
 
-`parkour.block_id`
+´parkour.id´ is the id of parkours that used at least 1 special parkour block. It is used to target and activate/deactivate all the blocks in a parkour.
 
 ##
 
-`parkour.active`
+`parkour.block_id` is the id of a special parkour block. It's used to target them with other special blocks like trigger blocks or with command blocks. 
 
 ##
 
-`parkour.toggle`
+`parkour.active` if 0 the special block is deactivated. Only if 1 it activates its timer or if the timer is 0 is triggerable.
 
+##
+
+`parkour.toggle` is mostly used to trigger a special blocks actions(snake block starts moving) or determine it's state(0 toggle block visible, 1 toggle block invisible).
