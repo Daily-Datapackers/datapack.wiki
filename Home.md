@@ -10,6 +10,7 @@ Here you can get information about all the current features and how to create ne
   - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Minigames#minigames)
 ## 
 ### [Cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics)
+  - [Using cosmetics](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#using-cosmetics)
   - [Custom models](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#with-custom-model)
   - [Particles only](https://github.com/Daily-Datapackers/datapack/wiki/Cosmetics#particles-only)
 
@@ -28,8 +29,8 @@ Here you can get information about all the current features and how to create ne
   - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Advancements#minigames)
 ##
 ### [Loot Tables](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables)
-  - [Internal usage only]()
-  - [Special Items]()
+  - [Internal Usage Only](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables#internal-usage-only)
+  - [Special Items](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables#special-items)
 ## 
 ### [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames)
   - [Hub Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames#hub-minigames)
