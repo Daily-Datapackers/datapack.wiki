@@ -13,6 +13,7 @@
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/info_getter.png" width="40">`Info Getter` Only if you single select a block you can read all it's settings<br>
 <p><img src="https://i.imgur.com/aEituDW.png" width="400">
+If a setting is blank it either isn't set or hasn't loaded yet. Settings like Home Position only load after activating it for the first time.
 
 <br>**Command:** `/loot give @s loot tools:info_getter`
 
