@@ -65,6 +65,7 @@
 - Parkour ID: The number of the parkour this block is used in.
 - Main Block Material: The material of the placed block.
 - Secondary Block Material: Not used.
+- Activation state: If 0 not active. If 1 active.
 - Timer: Time between changing states. If 0 timer won't count and the block has to activate with a trigger block.
 - Timer Start: How much time already passed on the timer. (If it's bigger than the timer it will snap back to 1)
 - Toggle State: If 0 state is solid. If 1 state is ghost.
@@ -79,6 +80,7 @@
 - Parkour ID: The number of the parkour this block is used in.
 - Main Block Material: The material of the placed blocks.
 - Secondary Block Material: The material of the placed blocks. (If you add a secondary material it will switch every block between main and secondary material)
+- Activation state: If 0 not active. If 1 active.
 - Timer: Time between placing blocks.
 - Timer Start: How much time already passed on the timer. (If it's bigger than the timer it will snap back to 1)
 - Misc Timer: Length of the "snake". (If not set or set below 1, it will snap b to 1)
