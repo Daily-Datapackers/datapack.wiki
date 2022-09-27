@@ -25,7 +25,10 @@
 
 ##
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_selector.png" width="40">`Val Selector` With the val selector you can set the %val score of the settings scoreboard
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_selector.png" width="40">`Val Selector` With the val selector you can set the %val score of the settings scoreboard.
+- With a right click, it adds your current Rotation[1] to the score.
+- By shift-right-clicking, you can set it back to 0.
+- If you don't want to use this tool just set the score manually with the command `/scoreboard players set %val settings <number>`
 
 ##
 
