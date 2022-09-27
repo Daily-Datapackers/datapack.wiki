@@ -35,6 +35,8 @@
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/blocktype_changer.png" width="40">`Blocktype Changer`
 
+##
+
 ## Minigames
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">`Toggle Block`
