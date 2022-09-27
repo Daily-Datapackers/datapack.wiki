@@ -8,6 +8,10 @@ If you create a new one please write an explanation for it in this list.
 
 ##
 
+`settings` is to set the settings of some things. Currently only used by %val to select a number that gets transferred to the blocksettings of parkour blocks.
+
+##
+
 `minigames.timer<number>` is a timer for all minigames stuff. If you need a timer more just add one in "minigames:load.mcfunction". Please keep the timer name format the same: the word timer with the next higher number directly attached.
 
 ##
