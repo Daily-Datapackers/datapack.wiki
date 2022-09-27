@@ -30,13 +30,18 @@ If you create a new one please write an explanation for it in this list.
 
 `hub.rejoin` is used to reactivate a player's cosmetics when rejoining.
 
+##
+
 ### Cosmetics
 
 `c.equipped_cosmetic` stores the id of the cosmetic the player is currently using.
 
+##
+
 ### Whack a Frog
 
 `whack_a_frog.id` is used in the "Whack a Frog" minigame to select the frogs to play their animation.
+##
 
 ### Parkour
 
