@@ -25,6 +25,6 @@
 
 ## Minigames
 
-`Toggle Block`
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">`Toggle Block`
 
-`Snake Block`
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/snake_block.png" width="40">`Snake Block`
