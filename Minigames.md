@@ -23,4 +23,6 @@ function minigames:whack_a_frog/_remove_nearest_mashine
 
 ## Minigames
 
+- `Parkour`
+
 - `Run or Die`
