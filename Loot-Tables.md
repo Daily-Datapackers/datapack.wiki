@@ -11,7 +11,7 @@
 
 # Special Items
 
-## Tools
+## Builder Tools
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/block_selector.png" width="40">`Block Selector`
 
