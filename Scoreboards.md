@@ -54,4 +54,4 @@ If you create a new one please write an explanation for it in this list.
 
 ##
 
-`parkour.toggle` is mostly used to trigger a special blocks actions(snake block starts moving) or determine it's state(0 toggle block visible, 1 toggle block invisible).
+`parkour.toggle` is mostly used to trigger a special blocks actions(snake block starts moving) or determine it's state(0 toggle block solid, 1 toggle block ghost).
