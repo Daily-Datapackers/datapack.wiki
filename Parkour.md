@@ -30,7 +30,7 @@
 - **Toggle State:** If set to 1 it will start following the path. If set to 0 mid-path it will stop and continue from where it stopped when set to 1 again.
 - **Timer 1:** Time between placing blocks.
 - **Timer 2:** How much time already passed on the timer. (If it's bigger than the timer it will snap back to 1)
-- **Timer 3:** Length of the "snake". (If not set or set below 1, it will snap b to 1)
+- **Timer 3:** Length of the "snake". (If not set or set below 1, it will snap to 1)
 
 <br>**Command:** `/loot give @s loot minigames:parkour_blocks/snake_block`
 
