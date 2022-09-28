@@ -13,8 +13,8 @@
 - **Secondary Block Material:** Not used.
 - **Activation state:** If 0 not active. If 1 active.
 - **Toggle State:** If 0 state is solid. If 1 state is ghost.
-- **Timer 1:** Time between changing states. If 0 timer won't count and the block has to activate with a trigger block.
-- **Timer 2:** How much time already passed on the timer. (If it's bigger than the timer it will snap back to 1)
+- **Timer 1:** How much time already passed on the timer. (If it's bigger than the timer it will snap back to 1)
+- **Timer 2:** Time between changing states. If 0 timer won't count and the block has to activate with a trigger block.
  
 <br>**Command:** `/loot give @s loot minigames:parkour_blocks/toggle_block`
 
@@ -28,8 +28,8 @@
 - **Secondary Block Material:** The material of the placed blocks. (If you add a secondary material it will switch every block between main and secondary material)
 - **Activation state:** If 0 not active. If 1 active.
 - **Toggle State:** If set to 1 it will start following the path. If set to 0 mid-path it will stop and continue from where it stopped when set to 1 again.
-- **Timer 1:** Time between placing blocks. 
-- **Timer 2:** How much time already passed on the timer. (If it's bigger than the timer it will snap back to 1)
+- **Timer 1:** How much time already passed on the timer. (If it's bigger than the timer it will snap back to 1)
+- **Timer 2:** Time between placing blocks. 
 - **Timer 3:** Length of the "snake". (If not set or set below 1, it will snap to 1)
 
 <br>**Command:** `/loot give @s loot minigames:parkour_blocks/snake_block`
