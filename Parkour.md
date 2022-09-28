@@ -3,6 +3,8 @@
 <br>**Settings:**
 - **Parkour ID:**
 - **Activation state:** If 0 not active. If 1 is active.
+- **Toggle State:** If 0 can trigger other blocks. If 1 cannot trigger other blocks.
+
 
 ##
 
