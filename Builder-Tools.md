@@ -47,3 +47,7 @@
 - Using offhand will change the secondary material. If you don't drop a new material on the block before placing the blocktype changer it sets the secondary material back to null,
 
 <br>**Command:** `/loot give @s loot tools:blocktype_changer`
+
+##
+
+`Linking Tool` You use this tool to link a special parkour block to trigger blocks. You have to select all the trigger blocks you want to use and then stand on the block that you want to connect to the trigger blocks. With a right-click, the parkour block sends some particles in the air and all selected trigger blocks will suck the particles in.
