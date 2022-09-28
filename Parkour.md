@@ -4,7 +4,10 @@
 - **Parkour ID:**
 - **Activation state:** If 0 not active. If 1 is active.
 - **Toggle State:** If 0 can trigger other blocks. If 1 cannot trigger other blocks.
-
+- **Timer 1:** Time that already passed till toggle back.
+- **Timer 2:** Time till it toggles back after activating. (If its 0, it won't toggle back)
+- **Timer 3:** Time that already passed till reactivating the trigger block.
+- **Timer 4:** Time till you can use this trigger again. (If its 0, it will be single use only, but can be used again the next time the map is activated)
 
 ##
 
