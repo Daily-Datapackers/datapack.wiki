@@ -41,7 +41,19 @@
 
 <br>**Command:** `/loot give @s loot tools:blocktype_changer`
 
+##
+
+`Linking Tool`
+
+<br>**Command:** /loot give @s loot tools:linking_tool
+
 ## Minigames
+
+`Trigger Block`
+
+<br>**Command:** `/loot give @s loot minigames:parkour_blocks/trigger_block`
+
+##
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">`Toggle Block`
  
