@@ -33,9 +33,10 @@
 - right-clicking sets the selected settings to the new value:
     - **Parkour ID Setter:** Sets the parkour id of all selected blocks to %val.
     - **Toggle Active:** Changes the active state of a block and shows it with colored particles.
-    - **Timer 2 Setter:** Sets timer 1 of a block to %val.
-    - **Timer 3 Setter:** Sets timer to %val. Not used by every block and has different effects depending on the block.
-    - **Timer 4 Setter:** Sets the misc timer to %val. Not used by every block and has different effects depending on the block.
+    - **Timer 1 Setter:** Sets timer 1 of a block to %val.
+    - **Timer 2 Setter:** Sets timer 2 of a block to %val.
+    - **Timer 3 Setter:** Sets timer 3 to %val. Not used by every block and has different effects depending on the block.
+    - **Timer 4 Setter:** Sets timer 4 to %val. Not used by every block and has different effects depending on the block.
 
 <br>**Command:** `/loot give @s loot tools:val_setter`
 
