@@ -1,4 +1,4 @@
-`Trigger Block` This block is only used to trigger other blocks.
+`Trigger Block` This block is only used to trigger other blocks, if you didn't set a timer for them. 
 
 <br>**Settings:**
 - **Parkour ID:**
