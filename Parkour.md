@@ -9,6 +9,8 @@
 - **Timer 3:** Time that already passed till reactivating the trigger block.
 - **Timer 4:** Time till you can use this trigger again. (If its 0, it will be single use only, but can be used again the next time the map is activated)
 
+<br>**Command:** `/loot give @s loot minigames:parkour_blocks/trigger_block`
+
 ##
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">`Toggle Block` This block switches between two states, solid and ghost.
