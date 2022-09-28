@@ -1,4 +1,4 @@
-`Trigger Block` not done yet
+`Trigger Block` This block is only used to trigger other blocks.
 
 <br>**Settings:**
 - **Parkour ID:**
