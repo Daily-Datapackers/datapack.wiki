@@ -30,7 +30,7 @@
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_setter.png" width="40">`Val Setter` With this tool you can change the different settings of a block.
 - Shift-right-clicking changes the settings of the tool.
-- right-clicking changes the selected settings:
+- right-clicking sets the selected settings to the new value:
     - **Parkour ID Setter:** Sets the parkour id of all selected blocks to %val.
     - **Toggle Active:** Changes the active state of a block and shows it with colored particles.
     - **Timer Setter:** Sets the timer duration of a block to %val. (If the timer is 0 it won't count and the block has to be triggerd with a trigger block)
