@@ -2,6 +2,7 @@
 
 <br>**Settings:**
 - **Parkour ID:**
+- **Activation state:** If 0 not active. If 1 is active.
 
 ##
 
@@ -11,7 +12,7 @@
 - **Parkour ID:** The number of the parkour this block is part of.
 - **Main Block Material:** The material of the placed block.
 - **Secondary Block Material:** Not used.
-- **Activation state:** If 0 not active. If 1 active.
+- **Activation state:** If 0 not active. If 1 is active.
 - **Toggle State:** If 0 state is solid. If 1 state is ghost.
 - **Timer 1:** How much time already passed on the timer. (If set bigger than timer2, it will be set equal to timer 2)
 - **Timer 2:** Time between changing states. If 0 timer won't count and the block has to activate with a trigger block.
@@ -26,7 +27,7 @@
 - **Parkour ID:** The number of the parkour this block is part of.
 - **Main Block Material:** The material of the placed blocks.
 - **Secondary Block Material:** The material of the placed blocks. (If you add a secondary material it will switch every block between main and secondary material)
-- **Activation state:** If 0 not active. If 1 active.
+- **Activation state:** If 0 not active. If 1 is active.
 - **Toggle State:** If set to 1 it will start following the path. If set to 0 mid-path it will stop and continue from where it stopped when set to 1 again.
 - **Timer 1:** How much time already passed on the timer. (If set bigger than timer2, it will be set equal to timer 2)
 - **Timer 2:** Time between placing blocks. 
