@@ -1,5 +1,8 @@
 `Trigger Block` not done yet
 
+<br>**Settings:**
+- **Parkour ID:**
+
 ##
 
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">`Toggle Block` This block switches between two states, solid and ghost.
