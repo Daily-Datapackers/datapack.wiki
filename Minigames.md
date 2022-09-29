@@ -30,6 +30,7 @@ function minigames:whack_a_frog/_remove_nearest_mashine
 
 - `Dont Stop Running`
 
+## Technical Things
 **Dont Stop Running** is a game, where your goal is to not stop running!
 
 To give yourself the tag, that doesn't let you stop running, do this command:
@@ -38,3 +39,9 @@ tag @s add dont_stop_running.running
 ```
 
 _**[I'll put a checkpoint command when it's done!]**_
+## Maps
+There are currently _< Will set when more maps made>_
+
+**These are:**
+- Dimension, By: _Diamond_
+- Autumn, By: _LoginatorV_
