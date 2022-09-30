@@ -44,7 +44,7 @@ _**[I'll put a checkpoint command when it's done!]**_
 There are currently _< Number Of Maps (Will set when more maps made)>_
 
 **These are:**
-- Dimension, By: _Diamond_
+- Dimensions, By: _Diamond_
 
 _**[I'll put a image when it's done!]**_
 - Autumn, By: _LoginatorV_
