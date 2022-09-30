@@ -44,11 +44,18 @@
 
 ##
 
-`Ceiling Block` not done yet
+`Fan Block` This Block will fling you up in the air if you stand on it.
+
+<br>**Settings:**
+- **Parkour ID:** The number of the parkour this block is part of.
+- **Activation state:** If 0 not active. If 1 is active.
+- **Timer 4:** How high this block will give you the levitation effect. (Levitation throws you a bit higher, because of momentum)
+
+<br>**Command:** `/loot give @s loot minigames:parkour_blocks/fan_block`
 
 ##
 
-`Fan Block` not done yet
+`Ceiling Block` not done yet
 
 ##
 
