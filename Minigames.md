@@ -37,8 +37,13 @@ To give yourself the tag, that doesn't let you stop running, do this command:
 ```mcfunction
 tag @s add dont_stop_running.running
 ```
-
-_**[I'll put a checkpoint command when it's done!]**_
+**Checkpoints**
+When you step on checkpoint, you get a spawnpoint!
+To give yourself a checkpoint spawn egg, do:
+```mcfunction
+loot give @s loot tools:checkpoint
+```
+_**[I'll update checkpoints, in this state, they are kinda buggy!]**_
 
 ## Maps
 There are currently _< Number Of Maps (Will set when more maps made)>_
