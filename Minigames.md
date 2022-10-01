@@ -38,12 +38,7 @@ To give yourself the tag, that doesn't let you stop running, do this command:
 tag @s add dont_stop_running.running
 ```
 **Checkpoints**
-When you step on checkpoint, you get a spawnpoint!
-To give yourself a checkpoint spawn egg, do:
-```mcfunction
-loot give @s loot tools:checkpoint
-```
-_**[I'll update checkpoints, in this state, they are kinda buggy!]**_
+- [Detailed info on checkpoints and its tools](https://github.com/Daily-Datapackers/datapack/wiki/Builder-Tools#dont-stop-running-tools)
 
 ## Maps
 There are currently _< Number Of Maps (Will set when more maps made)>_
