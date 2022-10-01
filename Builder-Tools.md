@@ -53,3 +53,22 @@
 `Linking Tool` You use this tool to link a special parkour block to trigger blocks. You have to select all the trigger blocks you want to use and then stand on the block that you want to connect to the trigger blocks. With a right-click, the parkour block sends some particles in the air and all selected trigger blocks will suck the particles in.
 
 <br>**Command:** `/loot give @s loot tools:linking_tool`
+
+## Dont Stop Running Tools
+
+**Checkpoints**
+`Checkpoint` When you step on it, it will get you spawnpoint.
+To configure checkpoint respawn rotation, check `Checkpoint Setter`
+
+<br>**Command:** 
+```mcfunction
+loot give @s loot tools:checkpoint
+```
+_**[I'll update checkpoints, in this state, they are kinda buggy!]**_
+
+`Checkpoint Setter` You can set a rotation, that the player will respawn. To use it, stand on the pressureplate, and be positioned like you want the player to be when respawned. **You need to be STANDING on the checkpoint**
+
+<br>**Command:** 
+```mcfunction
+loot give @s loot tools:checkpoint_setter
+```
