@@ -43,13 +43,13 @@
 
 ##
 
-`Linking Tool`
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/linking_tool.png" width="40">`Linking Tool`
 
 <br>**Command:** /loot give @s loot tools:linking_tool
 
 ## Minigames
 
-`Trigger Block`
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/trigger_block.png" width="40">`Trigger Block`
 
 <br>**Command:** `/loot give @s loot minigames:parkour_blocks/trigger_block`
 
@@ -64,3 +64,16 @@
 <img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/snake_block.png" width="40">`Snake Block`
 
 <br>**Command:** `/loot give @s loot minigames:parkour_blocks/snake_block`
+
+##
+
+`Fan Block`
+
+<br>**Command:** `/loot give @s loot minigames:parkour_blocks/fan_block`
+
+##
+
+`Teleport Block`
+
+<br>**Command:** `/loot give @s loot minigames:parkour_blocks/teleport_block`
+
