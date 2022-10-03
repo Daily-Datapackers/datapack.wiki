@@ -1,4 +1,4 @@
-`Trigger Block` This block is only used to trigger other blocks, if you didn't set a timer for them. 
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/trigger_block.png" width="40">`Trigger Block` This block is only used to trigger other blocks, if you didn't set a timer for them. 
 
 <br>**Settings:**
 - **Parkour ID:**
