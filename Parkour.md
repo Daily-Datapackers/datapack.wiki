@@ -55,12 +55,17 @@
 
 ##
 
+`Teleport Block` This block will teleport you to a linked teleport block and back.
+
+<br>**Settings:**
+- **Parkour ID:** The number of the parkour this block is part of.
+- **Activation state:** If 0 not active. If 1 is active.
+- **Timer 4:** This decides if it is a single(0), or multi(1) use teleporter.
+
+##
+
 `Ceiling Block` not done yet
 
 ##
 
 `Death Block` not done yet
-
-##
-
-`Portal Block` not done yet
