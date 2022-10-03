@@ -62,6 +62,8 @@
 - **Activation state:** If 0 not active. If 1 is active.
 - **Timer 4:** This decides if it is a single(0), or multi(1) use teleporter.
 
+<br>**Command:** `/loot give @s loot minigames:parkour_blocks/teleport_block`
+
 ##
 
 `Ceiling Block` not done yet
