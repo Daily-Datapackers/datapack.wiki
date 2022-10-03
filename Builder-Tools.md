@@ -50,7 +50,7 @@
 
 ##
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/linking_tool.png"width="40">`Linking Tool` You use this tool to link a special parkour block to trigger blocks. You have to select all the trigger blocks you want to use and then stand on the block that you want to connect to the trigger blocks. With a right-click, the parkour block sends some particles in the air and all selected trigger blocks will suck the particles in.
+<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/linking_tool.png" width="40">`Linking Tool` You use this tool to link a special parkour block to trigger blocks. You have to select all the trigger blocks you want to use and then stand on the block that you want to connect to the trigger blocks. With a right-click, the parkour block sends some particles in the air and all selected trigger blocks will suck the particles in.
 
 <br>**Command:** `/loot give @s loot tools:linking_tool`
 
