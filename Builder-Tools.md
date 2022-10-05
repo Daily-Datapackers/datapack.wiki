@@ -56,7 +56,7 @@
 
 ## Dont Stop Running Tools
 
-**Checkpoints**
+**Checkpoints**<br>
 <img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/checkpoint.png" width="60">`Checkpoint` When you step on it, it will get you spawnpoint.
 To configure checkpoint respawn rotation, check `Checkpoint Setter`
 
