@@ -2,7 +2,7 @@
 
 ## Parkour Block Tools
 
-<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/block_selector.png" width="50">`Block Selector` With this tool you can select the blocks, that you want to edit.
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/block_selector.png" width="60">`Block Selector` With this tool you can select the blocks, that you want to edit.
 - **Multi Selection:** Right-click to select all parkour blocks in a 3 block range.
 - **Single Selection:** Shift-right-click to select the nearest parkour block in a 3 block range. (all other selected blocks will be deselected)
 - **Deselect:** If there are no parkour blocks in a 3 block radius all selected blocks get deselected.
