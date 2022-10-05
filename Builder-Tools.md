@@ -11,8 +11,8 @@
 
 ##
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/info_getter.png" width="40">`Info Getter` Only if you single select a block you can read all it's settings<br>
-<p><img src="https://i.imgur.com/aEituDW.png" width="400">
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/info_getter.png" width="60">`Info Getter` Only if you single select a block you can read all it's settings<br>
+<p><img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/info_getter_example_image.png" width="400">
 <br>If a setting is blank, it either isn't set or hasn't loaded yet. Settings like Home Position only load after activating the block for the first time.
 
 <br>**Command:** `/loot give @s loot tools:info_getter`
