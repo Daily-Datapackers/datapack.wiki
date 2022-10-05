@@ -1,4 +1,4 @@
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/trigger_block.png" width="40">`Trigger Block` This block is only used to trigger other blocks, if you didn't set a timer for them. 
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/trigger_block.png" width="60">`Trigger Block` This block is only used to trigger other blocks, if you didn't set a timer for them. 
 
 <br>**Settings:**
 - **Parkour ID:**
@@ -13,7 +13,7 @@
 
 ##
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/toggle_block.png" width="40">`Toggle Block` This block switches between two states, solid and ghost.
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/toggle_block.png" width="60">`Toggle Block` This block switches between two states, solid and ghost.
 
 <br>**Settings:**
 - **Parkour ID:** The number of the parkour this block is part of.
@@ -28,7 +28,7 @@
 
 ##
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/blocks/snake_block.png" width="40">`Snake Block` This block, when triggered, will follow a path of light[level=0] blocks and will return to its start position when it can't find any. You can make loops but the end position cannot be the start position and the length cannot be longer than the path (for now).
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/snake_block.png" width="60">`Snake Block` This block, when triggered, will follow a path of light[level=0] blocks and will return to its start position when it can't find any. You can make loops but the end position cannot be the start position and the length cannot be longer than the path (for now).
 
 <br>**Settings:**
 - **Parkour ID:** The number of the parkour this block is part of.
@@ -44,7 +44,7 @@
 
 ##
 
-`Fan Block` This Block will fling you up in the air if you stand on it.
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/fan_block.png" width="60">`Fan Block` This Block will fling you up in the air if you stand on it.
 
 <br>**Settings:**
 - **Parkour ID:** The number of the parkour this block is part of.
@@ -55,7 +55,7 @@
 
 ##
 
-`Teleport Block` This block will teleport you to a linked teleport block and back.
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/teleport_block.png" width="60">`Teleport Block` This block will teleport you to a linked teleport block and back.
 
 <br>**Settings:**
 - **Parkour ID:** The number of the parkour this block is part of.
@@ -70,4 +70,4 @@
 
 ##
 
-`Death Block` not done yet
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/death_block.png" width="60">`Death Block` not done yet
