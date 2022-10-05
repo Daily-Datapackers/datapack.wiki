@@ -66,8 +66,11 @@
 
 ##
 
-`Ceiling Block` not done yet
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/death_block.png" width="60">`Death Block` The death block will kill any player that steps on it.
+
+<br>**Settings:**
+- **Activation state:** If 0 not active. If 1 is active.
 
 ##
 
-<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/death_block.png" width="60">`Death Block` not done yet
+`Ceiling Block` not done yet
