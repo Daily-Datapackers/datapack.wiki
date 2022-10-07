@@ -64,7 +64,6 @@ To configure checkpoint respawn rotation, check `Checkpoint Setter`
 ```mcfunction
 loot give @s loot tools:checkpoint
 ```
-_**[I'll update checkpoints, in this state, they are kinda buggy!]**_
 
 <img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/checkpoint_setter.png" width="60">`Checkpoint Setter` You can set a rotation, that the player will respawn. To use it, stand on the pressureplate, and be positioned like you want the player to be when respawned. **You need to be STANDING on the checkpoint**
 
