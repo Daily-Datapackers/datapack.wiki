@@ -1,10 +1,10 @@
-<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/trigger_block.png" width="60">`Trigger Block` This block is only used to trigger other blocks, if you didn't set a timer for them. 
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/trigger_block.png" width="60">`Trigger Block` Used to trigger blocks which don’t have a timer set
 
 <br>**Settings:**
 - **Parkour ID:**
-- **Activation state:** If 0 not active. If 1 is active.
-- **Toggle State:** If 0 can trigger other blocks. If 1 cannot trigger other blocks.
-- **Timer 1:** Time that already passed till toggle back.
+- **Activation state:** 0 = inactive, 1 = active
+- **Toggle State:** 0 = can trigger other blocks, 1 = can't trigger other blocks
+- **Timer 1:** Time that already passed since toggled back
 - **Timer 2:** Time till it toggles back after activating. (If its 0, it won't toggle back)
 - **Timer 3:** Time that already passed till reactivating the trigger block.
 - **Timer 4:** Time till you can use this trigger again. (If its 0, it will be single use only, but can be used again the next time the map is activated)
