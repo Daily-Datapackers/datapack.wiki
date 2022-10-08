@@ -57,15 +57,15 @@
 ## Dont Stop Running Tools
 
 **Checkpoints**<br>
-<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/checkpoint.png" width="60">`Checkpoint` When you step on it, it will get you spawnpoint.
-To configure checkpoint respawn rotation, check `Checkpoint Setter`
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/checkpoint.png" width="60">`Checkpoint` Standing on this will set your spawnpoint for this minigame.
+To configure the checkpoints respawn rotation, check the `Checkpoint Setter`
 
 <br>**Command:** 
 ```mcfunction
 loot give @s loot tools:checkpoint
 ```
 
-<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/checkpoint_setter.png" width="60">`Checkpoint Setter` You can set a rotation, that the player will respawn. To use it, stand on the pressureplate, and be positioned like you want the player to be when respawned. **You need to be STANDING on the checkpoint**
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/checkpoint_setter.png" width="60">`Checkpoint Setter` Sets the rotation the player respawns with. Stand on the checkpoint you want to change the respawn rotation of, face into that rotation and use this item. **You need to be STANDING on the checkpoint**
 
 <br>**Command:** 
 ```mcfunction
