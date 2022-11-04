@@ -71,9 +71,16 @@
 <br>**Settings:**
 - **Activation state:** If 0 not active. If 1 is active.
 
+<br>**Command:** `/loot give @s loot minigames:parkour_blocks/death_block`
+
+
 ##
 
 <img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/ceiling_block_sticky.png" width="60"> <img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/ceiling_block_release.png" width="60">`Ceiling Block` The ceiling block has two parts. One that sticks you to the ceiling(honey) and one that washes the honey off an let's you down again(water). While stuck to the ceiling you get a custom block on your head, that looks like honey.  
 
 <br>**Settings:**
 - **Activation state:** If 0 not active. If 1 is active.
+
+<br>**Command:** `/loot give @s loot minigames:parkour_blocks/ceiling_block_sticky`
+<br>**Command:** `/loot give @s loot minigames:parkour_blocks/ceiling_block_release`
+
