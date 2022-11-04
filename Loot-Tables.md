@@ -77,3 +77,16 @@
 
 <br>**Command:** `/loot give @s loot minigames:parkour_blocks/teleport_block`
 
+##
+
+`Death Block`
+
+<br>**Command:** /loot give @s loot minigames:parkour_blocks/death_block
+
+##
+
+`Ceiling Block`
+
+<br>**Command:** /loot give @s loot minigames:parkour_blocks/ceiling_block_sticky
+<br>**Command:** /loot give @s loot minigames:parkour_blocks/ceiling_block_release
+
