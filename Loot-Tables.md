@@ -13,25 +13,25 @@
 
 ## Builder Tools
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/block_selector.png" width="40">`Block Selector`
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/block_selector.png" width="60">`Block Selector`
 
 <br>**Command:** `/loot give @s loot tools:block_selector`
 
 ##
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/info_getter.png" width="40">`Info Getter`
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/info_getter.png" width="60">`Info Getter`
 
 <br>**Command:** `/loot give @s loot tools:info_getter`
 
 ##
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_selector.png" width="40">`Val Selector`
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/val_selector.png" width="60">`Val Selector`
 
 <br>**Command:** `/loot give @s loot tools:val_selector`
 
 ##
 
-<img src="https://github.com/Daily-Datapackers/Builder-Tools-Textures/blob/main/assets/minecraft/textures/item/tools/val_setter.png" width="40">`Val Setter`
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/val_setter.png" width="60">`Val Setter`
 
 <br>**Command:** `/loot give @s loot tools:val_setter`
 
