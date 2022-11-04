@@ -73,4 +73,4 @@
 
 ##
 
-`Ceiling Block` not done yet
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/ceiling_block_sticky.png" width="60"><img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/ceiling_block_release.png" width="60">`Ceiling Block` not done yet
