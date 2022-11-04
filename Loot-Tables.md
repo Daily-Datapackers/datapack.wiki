@@ -81,12 +81,12 @@
 
 `Death Block`
 
-<br>**Command:** /loot give @s loot minigames:parkour_blocks/death_block
+<br>**Command:** `/loot give @s loot minigames:parkour_blocks/death_block`
 
 ##
 
 `Ceiling Block`
 
-<br>**Command:** /loot give @s loot minigames:parkour_blocks/ceiling_block_sticky
-<br>**Command:** /loot give @s loot minigames:parkour_blocks/ceiling_block_release
+<br>**Command:** `/loot give @s loot minigames:parkour_blocks/ceiling_block_sticky`
+<br>**Command:** `/loot give @s loot minigames:parkour_blocks/ceiling_block_release`
 
