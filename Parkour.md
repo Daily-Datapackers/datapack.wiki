@@ -44,7 +44,7 @@
 
 ##
 
-<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/fan_block.png" width="60">`Fan Block` This Block will fling you up in the air if you stand on it.
+<img src="https://github.com/Daily-Datapackers/wiki_resources/blob/main/datapack/fan_block.png" width="60">`Fan Block` [UNDER DEVELOPMENT AGAIN] This Block will fling you up in the air if you stand on it.
 
 <br>**Settings:**
 - **Parkour ID:** The number of the parkour this block is part of.
