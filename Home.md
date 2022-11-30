@@ -34,6 +34,8 @@ Here you can get information about all the current features and how to create ne
     - [Internal Usage Only](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables#internal-usage-only)
     - [Special Items](https://github.com/Daily-Datapackers/datapack/wiki/Loot-Tables#special-items)
 
+- [Tags](https://github.com/Daily-Datapackers/datapack/wiki/Tags)
+
 - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames)
     - [Hub Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames#hub-minigames)
     - [Minigames](https://github.com/Daily-Datapackers/datapack/wiki/Creating-Minigames#minigames)
